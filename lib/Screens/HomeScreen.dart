@@ -1,4 +1,5 @@
 import 'package:buuds/Widgets/BoxIcon.dart';
+import 'package:buuds/Widgets/StyledTextGroup.dart';
 import 'package:buuds/Widgets/TextField.dart';
 import 'package:buuds/appTheme/Colors.dart';
 import 'package:buuds/appTheme/FontStyles.dart';
@@ -55,53 +56,11 @@ class HomeScreen extends StatelessWidget {
                               ),
                             ),
                           ),
-                          Text.rich(
-                            TextSpan(
-                              children: [
-                                TextSpan(
-                                  text: "Y",
-                                  style: GoogleFonts.inter(
-                                    textStyle: TextStyle(
-                                      fontWeight: FontWeight.w800,
-                                      color: AppTextColors.primary,
-                                      fontSize: AppFontSizes.headLineTextSize,
-                                    ),
-                                  ),
-                                ),
-                                // orange "O" with headline dot style dot color
-                                TextSpan(
-                                  text: "o",
-                                  style: GoogleFonts.inter(
-                                    textStyle: TextStyle(
-                                      fontWeight: FontWeight.w800,
-                                      color: AppTextColors.headlineDot,
-                                      fontSize: AppFontSizes.headLineTextSize,
-                                    ),
-                                  ),
-                                ),
-                                TextSpan(
-                                  text: "u",
-                                  style: GoogleFonts.inter(
-                                    textStyle: TextStyle(
-                                      fontWeight: FontWeight.w800,
-                                      color: AppTextColors.primary,
-                                      fontSize: AppFontSizes.headLineTextSize,
-                                    ),
-                                  ),
-                                ),
-                                // nearby text span
-                                TextSpan(
-                                  text: " Want to Go?",
-                                  style: GoogleFonts.inter(
-                                    textStyle: TextStyle(
-                                      fontWeight: FontWeight.w800,
-                                      color: AppTextColors.primary,
-                                      fontSize: AppFontSizes.headLineTextSize,
-                                    ),
-                                  ),
-                                ),
-                              ],
-                            ),
+                          YellowTextGroup(
+                            beforeStyleText: "Y",
+                            afterStyleText: "u",
+                            yelloText: "o",
+                            spacingText: " Want to Go?",
                           ),
                         ],
                       ),

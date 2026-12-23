@@ -1,3 +1,4 @@
+import 'package:buuds/Widgets/StyledTextGroup.dart';
 import 'package:buuds/Widgets/TextField.dart';
 import 'package:buuds/appTheme/AppButton.dart';
 import 'package:buuds/appTheme/AppIcons.dart';
@@ -57,53 +58,11 @@ class SignUp extends StatelessWidget {
                     ),
                   ),
                 ),
-                Text.rich(
-                  TextSpan(
-                    children: [
-                      TextSpan(
-                        text: "Ar",
-                        style: GoogleFonts.inter(
-                          textStyle: TextStyle(
-                            fontWeight: FontWeight.w800,
-                            color: AppTextColors.primary,
-                            fontSize: AppFontSizes.headLineTextSize,
-                          ),
-                        ),
-                      ),
-                      // orange "O" with headline dot style dot color
-                      TextSpan(
-                        text: "o",
-                        style: GoogleFonts.inter(
-                          textStyle: TextStyle(
-                            fontWeight: FontWeight.w800,
-                            color: AppTextColors.headlineDot,
-                            fontSize: AppFontSizes.headLineTextSize,
-                          ),
-                        ),
-                      ),
-                      TextSpan(
-                        text: "und",
-                        style: GoogleFonts.inter(
-                          textStyle: TextStyle(
-                            fontWeight: FontWeight.w800,
-                            color: AppTextColors.primary,
-                            fontSize: AppFontSizes.headLineTextSize,
-                          ),
-                        ),
-                      ),
-                      // nearby text span
-                      TextSpan(
-                        text: " You",
-                        style: GoogleFonts.inter(
-                          textStyle: TextStyle(
-                            fontWeight: FontWeight.w800,
-                            color: AppTextColors.primary,
-                            fontSize: AppFontSizes.headLineTextSize,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
+                YellowTextGroup(
+                  beforeStyleText: "Ar",
+                  afterStyleText: "und",
+                  yelloText: "o",
+                  spacingText: " You",
                 ),
                 SizedBox(height: 35),
                 CustomTextField(
