@@ -1,5 +1,4 @@
 import 'package:buuds/Screens/HomeScreen.dart';
-import 'package:buuds/appTheme/AppIcons.dart';
 import 'package:flutter/material.dart';
 import 'package:hugeicons/hugeicons.dart';
 
@@ -79,13 +78,16 @@ class _CustomNavigationBarState extends State<CustomNavigationBar> {
                   ),
                   BottomNavigationBarItem(
                     icon: _buildNavIcon(
-                      AppIcons.maps(),
+                      HugeIcons.strokeRoundedGoogleMaps,
                       currentIndex == 2,
                     ),
                     label: "",
                   ),
                   BottomNavigationBarItem(
-                    icon: _buildNavIcon(AppIcons.person(), currentIndex == 3),
+                    icon: _buildNavIcon(
+                      HugeIcons.strokeRoundedProfile,
+                      currentIndex == 3,
+                    ),
                     label: "",
                   ),
                 ],
