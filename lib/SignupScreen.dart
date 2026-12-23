@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:hugeicons/hugeicons.dart';
 
+import 'Widgets/BoxIcon.dart';
 import 'Widgets/MutedText.dart';
 import 'appTheme/Colors.dart';
 
@@ -182,25 +183,6 @@ class SignUp extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-class CircularBoxWithIcon extends StatelessWidget {
-  final HugeIcon icon;
-  const CircularBoxWithIcon({super.key, required this.icon});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      height: 45,
-      width: 45,
-      padding: EdgeInsets.all(10),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(25),
-        color: Colors.grey.shade100,
-      ),
-      child: icon,
     );
   }
 }

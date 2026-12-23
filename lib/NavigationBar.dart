@@ -85,7 +85,7 @@ class _CustomNavigationBarState extends State<CustomNavigationBar> {
                   ),
                   BottomNavigationBarItem(
                     icon: _buildNavIcon(
-                      HugeIcons.strokeRoundedProfile,
+                      HugeIcons.strokeRoundedStudentCard,
                       currentIndex == 3,
                     ),
                     label: "",
